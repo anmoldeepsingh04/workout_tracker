@@ -7803,6 +7803,198 @@
      "note": null
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "routine": "Full Body",
+   "notes": null,
+   "created_at": "2026-12-04T19:29:23",
+   "sets": [
+    {
+     "exercise": "Barbell Squat",
+     "position": 0,
+     "set_number": 1,
+     "weight": 50.0,
+     "reps": 10,
+     "note": null
+    },
+    {
+     "exercise": "Barbell Squat",
+     "position": 0,
+     "set_number": 2,
+     "weight": 55.0,
+     "reps": 10,
+     "note": null
+    },
+    {
+     "exercise": "Barbell Squat",
+     "position": 0,
+     "set_number": 3,
+     "weight": 50.0,
+     "reps": 10,
+     "note": null
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "position": 1,
+     "set_number": 1,
+     "weight": 12.5,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "position": 1,
+     "set_number": 2,
+     "weight": 15.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Incline Dumbbell Press",
+     "position": 1,
+     "set_number": 3,
+     "weight": 12.5,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "position": 2,
+     "set_number": 1,
+     "weight": 47.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "position": 2,
+     "set_number": 2,
+     "weight": 47.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Lat Pulldown",
+     "position": 2,
+     "set_number": 3,
+     "weight": 40.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "position": 3,
+     "set_number": 1,
+     "weight": 47.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "position": 3,
+     "set_number": 2,
+     "weight": 47.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Seated Cable Row",
+     "position": 3,
+     "set_number": 3,
+     "weight": 40.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Cable Lateral Raise",
+     "position": 4,
+     "set_number": 1,
+     "weight": 5.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Cable Lateral Raise",
+     "position": 4,
+     "set_number": 2,
+     "weight": 2.5,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "position": 5,
+     "set_number": 1,
+     "weight": 12.5,
+     "reps": 10,
+     "note": null
+    },
+    {
+     "exercise": "Dumbbell Curl",
+     "position": 5,
+     "set_number": 2,
+     "weight": 10.0,
+     "reps": 8,
+     "note": null
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "position": 6,
+     "set_number": 1,
+     "weight": 12.5,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Triceps Pushdown",
+     "position": 6,
+     "set_number": 2,
+     "weight": 15.0,
+     "reps": 8,
+     "note": null
+    },
+    {
+     "exercise": "Farmer Walk",
+     "position": 7,
+     "set_number": 1,
+     "weight": 20.0,
+     "reps": 75,
+     "note": null
+    },
+    {
+     "exercise": "Farmer Walk",
+     "position": 7,
+     "set_number": 2,
+     "weight": 24.0,
+     "reps": 60,
+     "note": null
+    },
+    {
+     "exercise": "Floor Crunch",
+     "position": 8,
+     "set_number": 1,
+     "weight": 0.0,
+     "reps": 30,
+     "note": null
+    },
+    {
+     "exercise": "Superman",
+     "position": 9,
+     "set_number": 1,
+     "weight": 0.0,
+     "reps": 12,
+     "note": null
+    },
+    {
+     "exercise": "Side Heel Touch",
+     "position": 10,
+     "set_number": 1,
+     "weight": 0.0,
+     "reps": 30,
+     "note": null
+    }
+   ]
   }
  ]
 }
